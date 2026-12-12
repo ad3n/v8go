@@ -9,6 +9,7 @@ import (
 	_ "github.com/ad3n/v8go/deps/include_libcxx/__bit"
 	_ "github.com/ad3n/v8go/deps/include_libcxx/__charconv"
 	_ "github.com/ad3n/v8go/deps/include_libcxx/__chrono"
+	_ "github.com/ad3n/v8go/deps/include_libcxx/__cmath"
 	_ "github.com/ad3n/v8go/deps/include_libcxx/__compare"
 	_ "github.com/ad3n/v8go/deps/include_libcxx/__concepts"
 	_ "github.com/ad3n/v8go/deps/include_libcxx/__condition_variable"
